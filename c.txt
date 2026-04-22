@@ -1,3 +1,4 @@
 learning git is fun
 its awesome
 lets continue
+now its branching and merging
