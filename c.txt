@@ -1,4 +1,5 @@
 learning git is fun
 its awesome
 lets continue
-now its branching and merging
+now its branching and mergin
+hello nowg
